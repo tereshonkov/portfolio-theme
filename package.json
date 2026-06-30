@@ -1,0 +1,16 @@
+{
+	"name": "dmytri-portfolio",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Build pipeline for custom Gutenberg blocks used by the Dmytro Portfolio FSE theme.",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"format": "wp-scripts format",
+		"lint:js": "wp-scripts lint-js",
+		"lint:css": "wp-scripts lint-style"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	}
+}

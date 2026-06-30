@@ -1,0 +1,71 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dmytro-portfolio/services-carousel",
+	"version": "0.1.0",
+	"title": "Services Carousel",
+	"category": "theme",
+	"icon": "slides",
+	"description": "Horizontally scrollable carousel of service cards with arrow navigation.",
+	"textdomain": "dmytri-portfolio",
+	"attributes": {
+		"sectionLabel": {
+			"type": "string",
+			"default": "01 — Services"
+		},
+		"heading": {
+			"type": "string",
+			"default": "More than code.\nOutcomes."
+		},
+		"intro": {
+			"type": "string",
+			"default": "Every engagement starts with the business question — then I pick the tooling that answers it. WordPress, Next.js or Laravel are means, not the pitch."
+		},
+		"services": {
+			"type": "array",
+			"default": [
+				{
+					"icon": "square",
+					"index": "01",
+					"title": "Marketing sites & landing pages",
+					"description": "Pages designed to turn visitors into enquiries. Built on WordPress (Elementor / FSE) so your team can edit content without touching me again.",
+					"tags": "WordPress · Elementor · FSE · Copy & CRO"
+				},
+				{
+					"icon": "diamond",
+					"index": "02",
+					"title": "Web applications",
+					"description": "Fast, scalable products with React & Next.js — dashboards, client portals and SaaS MVPs that feel premium and load instantly.",
+					"tags": "React · Next.js · SaaS · MVPs"
+				},
+				{
+					"icon": "triangle",
+					"index": "03",
+					"title": "Backend & integrations",
+					"description": "Reliable systems with Node.js & Laravel. Payments, CRMs, automations and the plumbing that makes a business run without you in the loop.",
+					"tags": "Node.js · Laravel · APIs · Automation"
+				},
+				{
+					"icon": "circle",
+					"index": "04",
+					"title": "Site care & recovery",
+					"description": "Hacked, slow or just neglected? PageSpeed fixes, malware cleanup, security hardening and ongoing maintenance — so the site stops being a liability.",
+					"tags": "PageSpeed · Security · Malware Cleanup · Maintenance"
+				}
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

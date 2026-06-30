@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dmytro-portfolio/project-filter",
+  "version": "0.1.0",
+  "title": "Project Filter",
+  "category": "theme",
+  "icon": "grid-view",
+  "description": "Filterable grid of portfolio projects (CPT 'project'), with client-side category filtering.",
+  "textdomain": "dmytro-portfolio",
+  "attributes": {
+    "sectionLabel": {
+      "type": "string",
+      "default": "03 — Work"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Selected projects."
+    },
+    "intro": {
+      "type": "string",
+      "default": "A mix of WordPress builds, Next.js apps and the backend work that holds them together."
+    },
+    "postsToShow": {
+      "type": "number",
+      "default": 12
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}
